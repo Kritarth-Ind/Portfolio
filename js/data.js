@@ -49,7 +49,7 @@ window.PORTFOLIO_DATA = {
   techStack: [
     { name: "Python", category: "Programming", level: 75 },
     { name: "Data Structures and Algorithms", category: "Core CS", level: 50 },
-    { name: "Data Analysis", category: "Analytics", level: 86 },
+    { name: "Data Analysis", category: "Analytics", level: 25 },
     { name: "Fundamentals of Data Analysis Mathematics", category: "Mathematics", level: 75 },
     { name: "AI", category: "Focus Area", level: 85 },
     { name: "LLMs", category: "Focus Area", level: 20 },
@@ -60,7 +60,7 @@ window.PORTFOLIO_DATA = {
   coreProficiency: [
     { name: "Python", level: 75 },
     { name: "Data Structures and Algorithms", level: 50 },
-    { name: "Data Analysis", level: 86 },
+    { name: "Data Analysis", level: 25 },
     { name: "Fundamentals of Data Analysis Mathematics", level: 75 },
     { name: "LLMs", level: 20 },
     { name: "Biotechnology", level: 55 }
